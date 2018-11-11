@@ -1,3 +1,3 @@
-Welcome to the HelloWorld wiki!
+HelloWorld，是很多人写的第一行代码，特别是运行成功的喜悦很令人兴奋，希望在前进的过程中不忘初心。
 
 # 参考资料
